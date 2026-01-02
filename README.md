@@ -1,0 +1,1 @@
+A simple, single-threaded brute force program written in C that uses the crypt_r function to calculate hash values. Crypt_r used instead of crypt to further develop the project into a multi-threaded one.
